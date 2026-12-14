@@ -1,3 +1,140 @@
+# --- Redirects (SEO: one URL per page) ---
+[[redirects]]
+  from = "https://www.salestaxsolutions.com/*"
+  to = "https://salestaxsolutions.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/about.html"
+  to = "/pages/about/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/audit-appeals.html"
+  to = "/pages/audit-appeals/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/audit-management.html"
+  to = "/pages/audit-management/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/auto-dealer-sales-tax-audit.html"
+  to = "/pages/blog/auto-dealer-sales-tax-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/california-contractor-sales-tax.html"
+  to = "/pages/blog/california-contractor-sales-tax/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/california-retail-sales-tax-audit-triggers.html"
+  to = "/pages/blog/california-retail-sales-tax-audit-triggers/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/california-sales-tax-exemptions.html"
+  to = "/pages/blog/california-sales-tax-exemptions/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/california-sales-tax-refund.html"
+  to = "/pages/blog/california-sales-tax-refund/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/cdtfa-appeal-process.html"
+  to = "/pages/blog/cdtfa-appeal-process/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/cdtfa-audit-notice.html"
+  to = "/pages/blog/cdtfa-audit-notice/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/cdtfa-cannabis-audit.html"
+  to = "/pages/blog/cdtfa-cannabis-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/cdtfa-collections-liens-levies.html"
+  to = "/pages/blog/cdtfa-collections-liens-levies/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/how-long-cdtfa-audit.html"
+  to = "/pages/blog/how-long-cdtfa-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/blog/restaurant-sales-tax-audit.html"
+  to = "/pages/blog/restaurant-sales-tax-audit/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/compliance.html"
+  to = "/pages/compliance/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/contact.html"
+  to = "/pages/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/excise-tax.html"
+  to = "/pages/excise-tax/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/industries/auto-dealers.html"
+  to = "/pages/industries/auto-dealers/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/industries/cannabis.html"
+  to = "/pages/industries/cannabis/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/industries/construction.html"
+  to = "/pages/industries/construction/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/industries/restaurants.html"
+  to = "/pages/industries/restaurants/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/industries/retail.html"
+  to = "/pages/industries/retail/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/refunds.html"
+  to = "/pages/refunds/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/return-preparation.html"
+  to = "/pages/return-preparation/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/services.html"
+  to = "/pages/services/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/thank-you.html"
+  to = "/pages/thank-you/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]

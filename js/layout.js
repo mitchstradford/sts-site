@@ -41,7 +41,7 @@ const NAV_HTML = `
   </style>
   <div class="container">
     <div class="nav__inner">
-      <a href="/index.html" class="nav__logo" aria-label="Sales Tax Solutions home">
+      <a href="/" class="nav__logo" aria-label="Sales Tax Solutions home">
         <div class="nav__mark"><span>STS</span></div>
         <div class="nav__name">
           <strong>Sales Tax Solutions</strong>
@@ -49,56 +49,56 @@ const NAV_HTML = `
         </div>
       </a>
       <ul class="nav__links" role="list">
-        <li><a href="/index.html">Home</a></li>
+        <li><a href="/">Home</a></li>
         <li class="nav__dropdown">
-          <a href="/pages/services.html">Services</a>
+          <a href="/pages/services/">Services</a>
           <div class="nav__dropdown-menu" role="menu">
-            <a href="/pages/audit-management.html">Sales Tax Audit Management</a>
-            <a href="/pages/audit-appeals.html">Sales Tax Audit Appeals</a>
-            <a href="/pages/compliance.html">Compliance &amp; Collection Matters</a>
-            <a href="/pages/refunds.html">Refunds &amp; Overpayments</a>
-            <a href="/pages/excise-tax.html">California Excise Tax</a>
-            <a href="/pages/return-preparation.html">Sales Tax Return Preparation</a>
+            <a href="/pages/audit-management/">Sales Tax Audit Management</a>
+            <a href="/pages/audit-appeals/">Sales Tax Audit Appeals</a>
+            <a href="/pages/compliance/">Compliance &amp; Collection Matters</a>
+            <a href="/pages/refunds/">Refunds &amp; Overpayments</a>
+            <a href="/pages/excise-tax/">California Excise Tax</a>
+            <a href="/pages/return-preparation/">Sales Tax Return Preparation</a>
           </div>
         </li>
         <li class="nav__dropdown">
           <a href="/pages/industries/">Industries</a>
           <div class="nav__dropdown-menu" role="menu">
-            <a href="/pages/industries/auto-dealers.html">Auto Dealers</a>
-            <a href="/pages/industries/cannabis.html">Cannabis</a>
-            <a href="/pages/industries/construction.html">Construction &amp; Contractors</a>
-            <a href="/pages/industries/restaurants.html">Restaurants &amp; Food Service</a>
-            <a href="/pages/industries/retail.html">Retail</a>
+            <a href="/pages/industries/auto-dealers/">Auto Dealers</a>
+            <a href="/pages/industries/cannabis/">Cannabis</a>
+            <a href="/pages/industries/construction/">Construction &amp; Contractors</a>
+            <a href="/pages/industries/restaurants/">Restaurants &amp; Food Service</a>
+            <a href="/pages/industries/retail/">Retail</a>
           </div>
         </li>
         <li class="nav__dropdown">
           <a href="/pages/blog/">Resources</a>
           <div class="nav__dropdown-menu" role="menu">
-            <a href="/pages/blog/cdtfa-audit-notice.html">What to Do After a CDTFA Notice</a>
-            <a href="/pages/blog/how-long-cdtfa-audit.html">How Long Does a CDTFA Audit Take?</a>
-            <a href="/pages/blog/cdtfa-appeal-process.html">CDTFA Appeal Process Explained</a>
-            <a href="/pages/blog/california-sales-tax-refund.html">How to Get a Sales Tax Refund</a>
-            <a href="/pages/blog/cdtfa-collections-liens-levies.html">CDTFA Liens &amp; Levies</a>
-            <a href="/pages/blog/california-sales-tax-exemptions.html">Exemptions Most Businesses Miss</a>
+            <a href="/pages/blog/cdtfa-audit-notice/">What to Do After a CDTFA Notice</a>
+            <a href="/pages/blog/how-long-cdtfa-audit/">How Long Does a CDTFA Audit Take?</a>
+            <a href="/pages/blog/cdtfa-appeal-process/">CDTFA Appeal Process Explained</a>
+            <a href="/pages/blog/california-sales-tax-refund/">How to Get a Sales Tax Refund</a>
+            <a href="/pages/blog/cdtfa-collections-liens-levies/">CDTFA Liens &amp; Levies</a>
+            <a href="/pages/blog/california-sales-tax-exemptions/">Exemptions Most Businesses Miss</a>
             <div class="nav__dropdown-divider"></div>
-            <a href="/pages/blog/restaurant-sales-tax-audit.html">Restaurants: Sales Tax Audits</a>
-            <a href="/pages/blog/cdtfa-cannabis-audit.html">Cannabis: CDTFA Audits</a>
-            <a href="/pages/blog/california-contractor-sales-tax.html">Construction: Sales Tax Rules</a>
-            <a href="/pages/blog/auto-dealer-sales-tax-audit.html">Auto Dealers: Sales Tax Audits</a>
-            <a href="/pages/blog/california-retail-sales-tax-audit-triggers.html">Retail: Audit Triggers</a>
+            <a href="/pages/blog/restaurant-sales-tax-audit/">Restaurants: Sales Tax Audits</a>
+            <a href="/pages/blog/cdtfa-cannabis-audit/">Cannabis: CDTFA Audits</a>
+            <a href="/pages/blog/california-contractor-sales-tax/">Construction: Sales Tax Rules</a>
+            <a href="/pages/blog/auto-dealer-sales-tax-audit/">Auto Dealers: Sales Tax Audits</a>
+            <a href="/pages/blog/california-retail-sales-tax-audit-triggers/">Retail: Audit Triggers</a>
             <div class="nav__dropdown-divider"></div>
             <a href="/pages/blog/">View All Resources →</a>
           </div>
         </li>
-        <li><a href="/pages/about.html">About</a></li>
-        <li><a href="/pages/contact.html">Contact</a></li>
+        <li><a href="/pages/about/">About</a></li>
+        <li><a href="/pages/contact/">Contact</a></li>
       </ul>
       <div style="display:flex;align-items:center;gap:1rem;">
         <div class="nav__phone">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
           <a href="tel:+19166336206">(916) 633-6206</a>
         </div>
-        <a href="/pages/contact.html" class="btn btn-primary nav__cta">Free Consultation</a>
+        <a href="/pages/contact/" class="btn btn-primary nav__cta">Free Consultation</a>
       </div>
       <button class="nav__hamburger" aria-label="Open menu" onclick="toggleMenu()">
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
@@ -109,42 +109,42 @@ const NAV_HTML = `
   </div>
   <div id="mobile-menu" style="display:none; background:var(--navy-mid); padding:1rem 1.5rem 1.5rem; border-top:1px solid rgba(255,255,255,0.07);">
     <ul style="list-style:none; display:flex; flex-direction:column; gap:0.25rem; margin-bottom:1rem;">
-      <li><a href="/index.html" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">Home</a></li>
+      <li><a href="/" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">Home</a></li>
       <li style="padding:0.5rem 0;">
         <div style="color:rgba(255,255,255,0.4); font-size:0.7rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.4rem;">Services</div>
         <ul style="list-style:none; display:flex; flex-direction:column; gap:0.1rem; padding-left:0.75rem;">
-          <li><a href="/pages/audit-management.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Audit Management</a></li>
-          <li><a href="/pages/audit-appeals.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Audit Appeals</a></li>
-          <li><a href="/pages/compliance.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Compliance &amp; Collections</a></li>
-          <li><a href="/pages/refunds.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Refunds &amp; Overpayments</a></li>
-          <li><a href="/pages/excise-tax.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">California Excise Tax</a></li>
-          <li><a href="/pages/return-preparation.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Return Preparation</a></li>
+          <li><a href="/pages/audit-management/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Audit Management</a></li>
+          <li><a href="/pages/audit-appeals/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Audit Appeals</a></li>
+          <li><a href="/pages/compliance/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Compliance &amp; Collections</a></li>
+          <li><a href="/pages/refunds/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Refunds &amp; Overpayments</a></li>
+          <li><a href="/pages/excise-tax/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">California Excise Tax</a></li>
+          <li><a href="/pages/return-preparation/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Return Preparation</a></li>
         </ul>
       </li>
       <li style="padding:0.5rem 0;">
         <div style="color:rgba(255,255,255,0.4); font-size:0.7rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.4rem;">Industries</div>
         <ul style="list-style:none; display:flex; flex-direction:column; gap:0.1rem; padding-left:0.75rem;">
-          <li><a href="/pages/industries/restaurants.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Restaurants &amp; Food Service</a></li>
-          <li><a href="/pages/industries/cannabis.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Cannabis</a></li>
-          <li><a href="/pages/industries/construction.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Construction &amp; Contractors</a></li>
-          <li><a href="/pages/industries/retail.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Retail</a></li>
-          <li><a href="/pages/industries/auto-dealers.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Auto Dealers</a></li>
+          <li><a href="/pages/industries/restaurants/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Restaurants &amp; Food Service</a></li>
+          <li><a href="/pages/industries/cannabis/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Cannabis</a></li>
+          <li><a href="/pages/industries/construction/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Construction &amp; Contractors</a></li>
+          <li><a href="/pages/industries/retail/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Retail</a></li>
+          <li><a href="/pages/industries/auto-dealers/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Auto Dealers</a></li>
         </ul>
       </li>
       <li style="padding:0.5rem 0;">
         <div style="color:rgba(255,255,255,0.4); font-size:0.7rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.4rem;">Resources</div>
         <ul style="list-style:none; display:flex; flex-direction:column; gap:0.1rem; padding-left:0.75rem;">
           <li><a href="/pages/blog/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">All Articles</a></li>
-          <li><a href="/pages/blog/cdtfa-audit-notice.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">CDTFA Audit Notice</a></li>
-          <li><a href="/pages/blog/cdtfa-appeal-process.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Appeal Process</a></li>
-          <li><a href="/pages/blog/california-sales-tax-refund.html" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Sales Tax Refunds</a></li>
+          <li><a href="/pages/blog/cdtfa-audit-notice/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">CDTFA Audit Notice</a></li>
+          <li><a href="/pages/blog/cdtfa-appeal-process/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Appeal Process</a></li>
+          <li><a href="/pages/blog/california-sales-tax-refund/" style="display:block; color:rgba(255,255,255,0.75); font-size:0.85rem; padding:0.3rem 0;">Sales Tax Refunds</a></li>
         </ul>
       </li>
-      <li><a href="/pages/about.html" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">About</a></li>
-      <li><a href="/pages/contact.html" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">Contact</a></li>
+      <li><a href="/pages/about/" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">About</a></li>
+      <li><a href="/pages/contact/" style="display:block; color:rgba(255,255,255,0.8); font-size:0.9rem; padding:0.5rem 0;">Contact</a></li>
       <li><a href="tel:+19166336206" style="display:block; color:rgba(255,255,255,0.6); font-size:0.85rem; padding:0.5rem 0;">(916) 633-6206</a></li>
     </ul>
-    <a href="/pages/contact.html" class="btn btn-primary" style="width:100%; justify-content:center;">Free Consultation</a>
+    <a href="/pages/contact/" class="btn btn-primary" style="width:100%; justify-content:center;">Free Consultation</a>
   </div>
 </nav>`;
 
@@ -168,33 +168,33 @@ const FOOTER_HTML = `
       <div class="footer__col">
         <h4>Services</h4>
         <ul>
-          <li><a href="/pages/audit-management.html">Audit Management</a></li>
-          <li><a href="/pages/audit-appeals.html">Audit Appeals</a></li>
-          <li><a href="/pages/compliance.html">Compliance & Collections</a></li>
-          <li><a href="/pages/refunds.html">Refunds & Overpayments</a></li>
-          <li><a href="/pages/excise-tax.html">California Excise Tax</a></li>
-          <li><a href="/pages/return-preparation.html">Return Preparation</a></li>
+          <li><a href="/pages/audit-management/">Audit Management</a></li>
+          <li><a href="/pages/audit-appeals/">Audit Appeals</a></li>
+          <li><a href="/pages/compliance/">Compliance & Collections</a></li>
+          <li><a href="/pages/refunds/">Refunds & Overpayments</a></li>
+          <li><a href="/pages/excise-tax/">California Excise Tax</a></li>
+          <li><a href="/pages/return-preparation/">Return Preparation</a></li>
         </ul>
       </div>
       <div class="footer__col">
         <h4>Industries</h4>
         <ul>
-            <a href="/pages/industries/auto-dealers.html">Auto Dealers</a>
-            <a href="/pages/industries/cannabis.html">Cannabis</a>
-            <a href="/pages/industries/construction.html">Construction &amp; Contractors</a>
-            <a href="/pages/industries/restaurants.html">Restaurants &amp; Food Service</a>
-            <a href="/pages/industries/retail.html">Retail</a>
+          <li><a href="/pages/industries/auto-dealers/">Auto Dealers</a></li>
+          <li><a href="/pages/industries/cannabis/">Cannabis</a></li>
+          <li><a href="/pages/industries/construction/">Construction &amp; Contractors</a></li>
+          <li><a href="/pages/industries/restaurants/">Restaurants &amp; Food Service</a></li>
+          <li><a href="/pages/industries/retail/">Retail</a></li>
         </ul>
       </div>
       <div class="footer__col">
         <h4>Resources</h4>
         <ul>
           <li><a href="/pages/blog/">All Articles</a></li>
-          <li><a href="/pages/blog/cdtfa-audit-notice.html">CDTFA Audit Notice</a></li>
-          <li><a href="/pages/blog/cdtfa-appeal-process.html">Appeal Process</a></li>
-          <li><a href="/pages/blog/california-sales-tax-refund.html">Sales Tax Refunds</a></li>
-          <li><a href="/pages/about.html">About Us</a></li>
-          <li><a href="/pages/contact.html">Free Consultation</a></li>
+          <li><a href="/pages/blog/cdtfa-audit-notice/">CDTFA Audit Notice</a></li>
+          <li><a href="/pages/blog/cdtfa-appeal-process/">Appeal Process</a></li>
+          <li><a href="/pages/blog/california-sales-tax-refund/">Sales Tax Refunds</a></li>
+          <li><a href="/pages/about/">About Us</a></li>
+          <li><a href="/pages/contact/">Free Consultation</a></li>
         </ul>
       </div>
       <div class="footer__col">
@@ -202,7 +202,8 @@ const FOOTER_HTML = `
         <ul>
           <li><a href="tel:+19166336206">(916) 633-6206</a></li>
           <li><a href="mailto:info@salestaxsolutions.com">info@salestaxsolutions.com</a></li>
-          <li><a href="/pages/contact.html">Schedule a Call</a></li>
+          <li style="color:rgba(255,255,255,0.55);font-size:0.8rem;">Mon–Fri, 9 AM–5 PM</li>
+          <li><a href="/pages/contact/">Schedule a Call</a></li>
           <li style="color:rgba(255,255,255,0.35);font-size:0.75rem;margin-top:0.5rem;">California · Statewide</li>
         </ul>
       </div>
@@ -221,7 +222,7 @@ function injectLayout() {
   if (footerEl) footerEl.outerHTML = FOOTER_HTML;
   const path = window.location.pathname;
   document.querySelectorAll('.nav__links a').forEach(a => {
-    if (a.getAttribute('href') === path || (path.endsWith('/') && a.getAttribute('href') === '/index.html')) {
+    if (a.getAttribute('href') === path) {
       a.classList.add('active');
     }
   });
