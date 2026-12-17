@@ -500,6 +500,8 @@ h3 { font-family: var(--font-sans); font-size: 1.1rem; font-weight: 600; }
 .service-detail__content h2 { font-size: 1.5rem; margin: 2rem 0 0.75rem; }
 .service-detail__content h3 { font-size: 1.2rem; margin: 1.75rem 0 0.6rem; }
 .service-detail__content p { color: var(--text-muted); margin-bottom: 1rem; line-height: 1.75; }
+.service-detail__content ol { padding-left: 1.4rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.925rem; margin-bottom: 1rem; }
+.service-detail__content li strong { color: var(--navy); }
 .service-detail__content ul { padding-left: 1.25rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.925rem; }
 .sidebar-card {
   background: var(--off-white);
