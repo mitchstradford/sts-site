@@ -36,8 +36,19 @@ const NAV_HTML = `
     .nav__dropdown > a::after { content:' ▾'; font-size:0.7rem; opacity:0.6; }
     .nav__links a { white-space: nowrap; }
     .nav__phone { font-size:0.8rem; color:rgba(255,255,255,0.6); display:flex; align-items:center; gap:0.4rem; white-space:nowrap; }
-    .nav__phone a { color:rgba(255,255,255,0.6); transition:color 0.15s; }
-    .nav__phone a:hover { color:#fff; }
+    .nav__phone { transition:color 0.15s; }
+    .nav__phone:hover { color:#fff; }
+    @media (max-width: 600px) {
+      .nav__phone-num { display:none; }
+      .nav__phone { width:40px; height:40px; justify-content:center; color:#fff; border:1px solid rgba(255,255,255,0.3); border-radius:8px; }
+      .nav__phone svg { width:18px; height:18px; }
+    }
+    @media (max-width: 400px) {
+      .nav__name small { display:none; }
+      .nav__inner { gap:0.75rem; }
+      .nav__logo { gap:0.6rem; }
+      .nav__hamburger { padding:0.35rem; }
+    }
   </style>
   <div class="container">
     <div class="nav__inner">
@@ -94,10 +105,10 @@ const NAV_HTML = `
         <li><a href="/pages/contact/">Contact</a></li>
       </ul>
       <div style="display:flex;align-items:center;gap:1rem;">
-        <div class="nav__phone">
+        <a href="tel:+19166336206" class="nav__phone" aria-label="Call (916) 633-6206">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-          <a href="tel:+19166336206">(916) 633-6206</a>
-        </div>
+          <span class="nav__phone-num">(916) 633-6206</span>
+        </a>
         <a href="/pages/contact/" class="btn btn-primary nav__cta">Free Consultation</a>
       </div>
       <button class="nav__hamburger" aria-label="Open menu" onclick="toggleMenu()">
